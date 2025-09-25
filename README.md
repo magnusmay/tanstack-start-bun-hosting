@@ -42,8 +42,27 @@ bun run build
 
 ## 🚀 Production Server with server.ts
 
-After building, the application can be started with the optimized production server:
+### Quick Start - Use in Your Project
 
+You can easily use this production server in your own TanStack Start project:
+
+1. **Copy the `server.ts` file** into your project root
+2. **Build your project** with `bun run build`
+3. **Start the server** directly with:
+   ```bash
+   bun run server.ts
+   ```
+
+Or add it to your `package.json` scripts:
+```json
+{
+  "scripts": {
+    "start": "bun run server.ts"
+  }
+}
+```
+
+Then run with:
 ```bash
 bun run start
 ```
@@ -111,7 +130,7 @@ bun run start
 
 The server displays a clear overview of all loaded assets at startup:
 
-```
+```txt
 📦 Loading static assets from ./dist/client...
    Max preload size: 5.00 MB
    Include patterns: *.js,*.css,*.woff2
